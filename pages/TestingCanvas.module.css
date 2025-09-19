@@ -1,0 +1,21 @@
+.canvas-wrapper {
+      padding: 1rem;
+    }
+    
+    .toolbar {
+      margin-bottom: 1rem;
+    }
+    
+    .toolbar button {
+      margin-right: 0.5rem;
+      padding: 0.4rem 0.8rem;
+      border: 1px solid #ccc;
+      background: #f9f9f9;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+    
+    .toolbar button:hover {
+      background: #eaeaea;
+    }
+    
